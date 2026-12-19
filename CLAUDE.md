@@ -2,6 +2,13 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Retired (2026-12-19)
+
+The live site `fr-pmp-drill.rabbyz.com` (Cloudflare Workers Builds from `main`, static assets)
+now redirects every path to the Optimus Portal, `https://optimus.rabbyz.com/pmp/`, through
+`_redirects` (302, so it can be undone); `index.html` is a redirect page as a fallback. The
+drill itself is maintained in the portal. To bring this site back: revert that commit.
+
 ## What This Is
 
 Static single-page PMP exam study tool. No build system, no framework, no package manager. The entire app lives in one file: `index.html` (vanilla JS + CSS + HTML). Content is `.md` files served via HTTP fetch.
